@@ -1,0 +1,3 @@
+interface:
+  display_name: "Change Impact Planner"
+  short_description: "Plan safe code changes with impact and test guidance"
